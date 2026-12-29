@@ -1,5 +1,7 @@
 # 🩺 Grilă examen final – Medicină Clinică
 
+[![Support me on Patreon](https://img.shields.io/badge/Patreon-Support_Me-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/ManicShadow)
+
 Aplicație web statică (HTML + JS, fără dependențe) cu întrebări tip grilă în limba română, pe capitolele manualului *Kumar & Clark – Medicină Clinică*, ediția a 10-a. Fiecare întrebare are 4 variante, răspuns corect și explicație. Baza conține peste 1.150 de întrebări în 23 de capitole (minimum 50 per capitol), redactate pe baza tematicii de rezidențiat.
 
 **Demo:** `https://<utilizator>.github.io/<repo>/`
